@@ -1,0 +1,13 @@
+EmployeeID,Name,Department,Role,ExperienceYears,Salary,Location
+101,Aarav Sharma,Engineering,Senior Developer,6,1450000,Bengaluru
+102,Priya Nair,Data Science,Data Analyst,2,750000,Bengaluru
+103,Rohan Verma,Marketing,Marketing Manager,5,1100000,Mumbai
+104,Sneha Reddy,Engineering,Software Engineer,3,950000,Hyderabad
+105,Vikram Singh,HR,HR Specialist,4,680000,Delhi
+106,Ananya Iyer,Data Science,Senior Data Scientist,7,1850000,Bengaluru
+107,Karthik Rao,Sales,Sales Executive,2,600000,Mumbai
+108,Meera Joshi,Engineering,Tech Lead,9,2200000,Bengaluru
+109,Rahul Das,Sales,Regional Sales Manager,6,1300000,Delhi
+110,Divya Menon,HR,HR Manager,8,1250000,Hyderabad
+111,Siddharth Jain,Data Science,Data Analyst,1,620000,Mumbai
+112,Pooja Kulkarni,Marketing,Content Strategist,3,720000,Bengaluru
