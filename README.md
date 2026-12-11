@@ -43,6 +43,11 @@ Data-analysis/
 ![Experience vs Salary](images/experience_vs_salary.png)
 * **Insight:** There is a strong positive correlation between years of experience and annual salary. Employees with 6+ years of experience consistently earn above ₹13L, whereas entry-level roles (1–2 years) cluster between ₹6L and ₹7.5L.
 
+### 3. Average Salary by Office Location
+![Average Salary by Location](images/avg_salary_by_location.png)
+* **Insight:** Bengaluru offers the highest average compensation (~₹14.3L) among all office locations, driven by the concentration of senior Engineering and Data Science roles in the city.
+
+
 ## Important Code Snippets
 Sorting employee records by salary and computing department-level averages using `pandas`:
 

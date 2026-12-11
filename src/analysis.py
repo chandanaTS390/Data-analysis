@@ -33,4 +33,17 @@ plt.tight_layout()
 plt.savefig('Images/experience_vs_salary.png')
 plt.close()
 
-print("\nCharts successfully saved to the images/ folder!")
+# 5. Chart 3: Average Salary by Location (NEW!)
+loc_avg = df.groupby('Location')['Salary'].mean().sort_values(ascending=False)
+plt.figure(figsize=(8, 5))
+loc_avg.plot(kind='bar', color='#1b9e77')
+plt.title('Average Salary by Office Location (INR)')
+plt.xlabel('City')
+plt.ylabel('Average Salary')
+plt.xticks(rotation=0)
+plt.tight_layout()
+plt.savefig('Images/avg_salary_by_location.png')
+plt.close()
+
+print("\nAll 3 charts successfully saved to the images/ folder!")
+
